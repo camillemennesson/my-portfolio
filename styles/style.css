@@ -771,7 +771,7 @@ a {
 
 .project-tags {
     position: absolute;
-    top: 24px;
+    top: 16px;
     left: 16px;
     display: flex;
     flex-wrap: wrap;
@@ -783,8 +783,8 @@ a {
     display: inline-flex;
     align-items: center;
     padding: 5px 10px;
-    background: #F7F6EB;
-    color: #080812;
+    background: #4c77af22;
+    color: #4C77AF;
     border-radius: 20px;
     font-size: 14px;
     font-weight: 500;
