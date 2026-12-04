@@ -177,7 +177,7 @@
     </div>
 
 
-    <div id="results">
+    <div id="résultats">
         <h3>Résultats et Impact</h3>
             <h4>Amélioration de l'UX</h4>
                 <p><li>Les utilisateurs ont signalé une
