@@ -752,6 +752,8 @@ a {
     line-height: 1.2;
     color: #080812;
     text-decoration: none;
+    width: 100%;
+    min-height: 2.4em;
 }
 
 /* CASE STUDIES */
