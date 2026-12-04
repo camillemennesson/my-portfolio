@@ -84,8 +84,7 @@
         <h4 class="toc-title">Table of contents</h4>
         <ul>
             <li><a href="#challenge">Challenges</a></li>
-            <li><a href="#research">Recherche Utilisateur</a></li>
-            <li><a href="#solution">Solution</a></li>
+            <li><a href="#solution">Solutions</a></li>
             <li><a href="#aperçu">Aperçu du Site</a></li>
             <li><a href="#résultats">Résultats</a></li>
         </ul>
