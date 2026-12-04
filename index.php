@@ -62,6 +62,13 @@
     <section id="Work">
         <div class="work-flex">
 
+        <div id="artconfidential" class="project">
+                <a href="Artconfidential.php">
+                    <img src="images/artconfidential/thumbnail.png" class="project-image" alt="artconfidential">
+                    <h3 data-i18n="work.artconfidential">Artconfidential - Refonte UX/UI du dashboard et de l'espace artistes (en cours)</h3>
+                </a>
+            </div>
+
             <div id="audion" class="project">
                 <a href="Audion.php">
                     <img src="images/audion/cover.png" class="project-image" alt="audion">
