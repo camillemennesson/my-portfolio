@@ -64,21 +64,45 @@
 
         <div id="artconfidential" class="project">
                 <a>
-                    <img src="images/artconfidential/thumbnail.png" class="project-image" alt="artconfidential">
+
+                    <div class="project-image-wrap">
+                        <img src="images/artconfidential/thumbnail.png" class="project-image" alt="artconfidential">
+                         <div class="project-tags">
+                            <span class="project-tag">SaaS</span>
+                            <span class="project-tag">Art & Culture</span>
+                            <span class="project-tag">E-commerce</span>
+
+                        </div>
+                    </div>
+
                     <h3 data-i18n="work.artconfidential">Artconfidential - Refonte UX/UI du dashboard et de l'espace artistes (en cours)</h3>
                 </a>
-            </div>
+        </div>
 
             <div id="audion" class="project">
                 <a href="Audion.php">
-                    <img src="images/audion/cover.png" class="project-image" alt="audion">
+                    <div class="project-image-wrap">
+                        <img src="images/audion/cover.png" class="project-image" alt="audion">
+                        <div class="project-tags">
+                            <span class="project-tag">Adtech</span>
+                            <span class="project-tag">Landing page</span>
+                        </div>
+                    </div>
+
                     <h3 data-i18n="work.audion">Audion - Landing page de campagne LinkedIn</h3>
                 </a>
             </div>
 
             <div id="riseup" class="project">
                 <a href="Riseup.php">
-                    <img src="images/riseupcover.jpg" class="project-image" alt="riseup">
+                    <div class="project-image-wrap">
+                        <img src="images/riseupcover.jpg" class="project-image" alt="riseup">
+                        <div class="project-tags">
+                            <span class="project-tag">HR & Learning</span>
+                            <span class="project-tag">Website</span>
+                        </div>
+                    </div>
+
                     <h3 data-i18n="work.riseup">Rise Up - Website redesign and Visual Asset Creation</h3>
                 </a>
             </div>
@@ -99,7 +123,13 @@
 
             <div class="project" id="soliguide">
                 <a href="Soliguide.php">
-                    <img src="images/soliguide.webp" class="project-image" alt="soliguide">
+                    <div class="project-image-wrap">
+                        <img src="images/soliguide.webp" class="project-image" alt="soliguide">
+                        <div class="project-tags">
+                            <span class="project-tag">Non-profit</span>
+                            <span class="project-tag">Mobile App</span>
+                        </div>
+                    </div>
                     <h3 data-i18n="work.soliguide">Soliguide - Refonte UX de l'app mobile</h3>
                 </a>
             </div>

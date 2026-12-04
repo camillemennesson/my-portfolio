@@ -756,6 +756,41 @@ a {
     min-height: 2.4em;
 }
 
+.project-image-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.project-tags {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    z-index: 2;
+}
+
+.project-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    background: #F7F6EB;
+    color: #080812;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1;
+}
+
 /* CASE STUDIES */
 .case-study {
     text-align: left;
