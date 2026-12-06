@@ -153,8 +153,7 @@ html.is-language-fading {
 }
 
 /* Navbar default state */
-.navbar-white,
-.navbar-black {
+.navbar-white{
     width: 100%;
     display: flex;
     align-items: center;
@@ -164,13 +163,12 @@ html.is-language-fading {
 }
 
 .navbar-white {
-    background-color: transparent;
+    background-color: #ffffff;
     color: #222;
 }
 
 .navbar-white.is-scrolled {
     background-color: #ffffff;
-    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
 /* NAVIGATION LINKS */
