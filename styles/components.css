@@ -159,7 +159,7 @@ html.is-language-fading {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1.2rem 5rem;
+    padding: 1.2rem 3rem;
     transition: background-color 0.2s ease;
 }
 
@@ -169,7 +169,7 @@ html.is-language-fading {
 }
 
 .navbar-white.is-scrolled {
-    background-color: #F7F6EB;
+    background-color: #ffffff;
     border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
