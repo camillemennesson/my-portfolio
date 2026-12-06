@@ -160,17 +160,14 @@ html.is-language-fading {
     justify-content: space-between;
     padding: 1.25rem;
     transition: background-color 0.2s ease;
-}
-
-.navbar-white {
-    background-color: transparent;
+    background: transparent;
     color: #222;
 }
 
 .navbar-white.is-scrolled {
     background-color: rgba(255, 255, 255, 0.82);
-    backdrop-filter: blur(400px);
-    -webkit-backdrop-filter: blur(400px);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
 }
 
 /* NAVIGATION LINKS */
