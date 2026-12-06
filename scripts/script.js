@@ -2,7 +2,7 @@
 // scripts/script.js
 
 document.addEventListener("DOMContentLoaded", function () {
-    console.log("✅ DOM fully loaded");
+    console.log("DOM fully loaded");
 
     // -------------------------------
     // ELEMENT SELECTORS
@@ -11,8 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
     const mybutton = document.getElementById("btn-back-to-top");
     const toc = document.getElementById("sticky-toc");
 
-    if (!mybutton) console.warn("⚠️ Back-to-top button not found");
-    if (!toc) console.warn("⚠️ TOC not found");
+    if (!mybutton) console.warn("Back-to-top button not found");
+    if (!toc) console.warn("TOC not found");
 
 
     // -------------------------------
@@ -29,94 +29,101 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 
-    
     // -------------------------------
-    // NAVBAR & FOOTER FETCH
+    // NAVBAR FETCH & SCROLL EFFECT
     // -------------------------------
-    const navbarType = document.getElementById("navbar-placeholder")?.getAttribute("data-navbar-type");
-    const footerType = document.getElementById("footer-placeholder")?.getAttribute("data-footer-type");
 
-    // NAVBAR
     const navbarPlaceholder = document.getElementById("navbar-placeholder");
 
     if (navbarPlaceholder) {
+        const navbarType = navbarPlaceholder.dataset.navbarType || "white";
+
         fetch("/components/navbar.html?v=" + Date.now())
             .then(response => {
-                if (!response.ok) throw new Error("Navbar not found: " + response.status);
+                if (!response.ok) {
+                    throw new Error("Navbar not found: " + response.status);
+                }
                 return response.text();
             })
             .then(data => {
                 const tempDiv = document.createElement("div");
                 tempDiv.innerHTML = data;
 
-                const navbarWhite = tempDiv.querySelector("#navbar-white");
-                const navbarBlack = tempDiv.querySelector("#navbar-black");
-
-                const chosen = navbarType === "black" ? navbarBlack : navbarWhite;
+                const chosen = tempDiv.querySelector(
+                    navbarType === "black" ? "#navbar-black" : "#navbar-white"
+                );
 
                 if (!chosen) {
-                    console.error("Navbar element not found in navbar.html");
+                    console.error("Navbar element not found:", navbarType);
                     return;
                 }
 
-                navbarPlaceholder.appendChild(chosen);
+                navbarPlaceholder.replaceChildren(chosen);
 
-                // Scroll effect
+                // Update navbar background on scroll
                 const updateNavbar = () => {
-    const scrolled = window.scrollY > 20;
+                    const isScrolled = window.scrollY > 20;
+                    chosen.classList.toggle("is-scrolled", isScrolled);
+                };
 
-    chosen.classList.toggle("is-scrolled", scrolled);
-
-    console.log("Scroll detected:", window.scrollY);
-    console.log("Navbar is-scrolled:", chosen.classList.contains("is-scrolled"));
-};
-
-window.addEventListener("scroll", updateNavbar, { passive: true });
-
-updateNavbar();
-
-console.log("Navbar loaded. Scroll listener attached.");
-
+                // Attach only one scroll listener
                 window.addEventListener("scroll", updateNavbar, { passive: true });
+
+                // Apply the correct state immediately
                 updateNavbar();
 
-                // Language
+                // Apply translations
                 if (window.applyLanguage) {
                     window.applyLanguage(navbarPlaceholder);
                 }
 
-                console.log("Navbar loaded. Scroll listener active.");
+                console.log("Navbar loaded:", navbarType);
+                console.log("Scroll listener active");
             })
-            .catch(error => console.error("Navbar fetch error:", error));
+            .catch(error => {
+                console.error("Navbar fetch error:", error);
+            });
     }
 
-    // FOOTER
+
+    // -------------------------------
+    // FOOTER FETCH
+    // -------------------------------
+
     const footerPlaceholder = document.getElementById("footer-placeholder");
 
     if (footerPlaceholder) {
+        const footerType = footerPlaceholder.dataset.footerType || "white";
+
         fetch("/components/footer.html")
             .then(response => {
-                if (!response.ok) throw new Error("Footer not found: " + response.status);
+                if (!response.ok) {
+                    throw new Error("Footer not found: " + response.status);
+                }
                 return response.text();
             })
             .then(data => {
                 const tempDiv = document.createElement("div");
                 tempDiv.innerHTML = data;
 
-                const footerWhite = tempDiv.querySelector("#footer-white");
-                const footerBlack = tempDiv.querySelector("#footer-black");
+                const chosen = tempDiv.querySelector(
+                    footerType === "black" ? "#footer-black" : "#footer-white"
+                );
 
-                const chosen = footerType === "black" ? footerBlack : footerWhite;
+                if (!chosen) {
+                    console.warn("Footer element not found:", footerType);
+                    return;
+                }
 
-                if (!chosen) return;
-
-                footerPlaceholder.appendChild(chosen);
+                footerPlaceholder.replaceChildren(chosen);
 
                 if (window.applyLanguage) {
                     window.applyLanguage(footerPlaceholder);
                 }
             })
-            .catch(error => console.error("Footer fetch error:", error));
+            .catch(error => {
+                console.error("Footer fetch error:", error);
+            });
     }
 
 
@@ -185,7 +192,7 @@ console.log("Navbar loaded. Scroll listener attached.");
 
                 setupFloatingNav();
 
-                console.log("✅ Floating nav loaded");
+                console.log("Floating nav loaded");
             })
             .catch(error => {
                 console.error("Floating nav error:", error);
@@ -241,7 +248,6 @@ console.log("Navbar loaded. Scroll listener attached.");
 
         img.addEventListener("click", () => {
 
-            // Create overlay
             const overlay = document.createElement("div");
 
             Object.assign(overlay.style, {
@@ -257,7 +263,6 @@ console.log("Navbar loaded. Scroll listener attached.");
                 cursor: "zoom-out"
             });
 
-            // Create fullscreen image
             const fullImg = document.createElement("img");
             fullImg.src = img.src;
 
@@ -269,12 +274,10 @@ console.log("Navbar loaded. Scroll listener attached.");
                 cursor: "default"
             });
 
-            // Close overlay on click outside image
             overlay.addEventListener("click", () => {
                 overlay.remove();
             });
 
-            // Prevent closing when clicking the image
             fullImg.addEventListener("click", event => {
                 event.stopPropagation();
             });
