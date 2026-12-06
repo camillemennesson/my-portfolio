@@ -33,57 +33,53 @@ document.addEventListener("DOMContentLoaded", function () {
     // NAVBAR FETCH & SCROLL EFFECT
     // -------------------------------
 
-    const navbarPlaceholder = document.getElementById("navbar-placeholder");
+    // NAVBAR
+const navbarPlaceholder = document.getElementById("navbar-placeholder");
 
-    if (navbarPlaceholder) {
-        const navbarType = navbarPlaceholder.dataset.navbarType || "white";
+if (navbarPlaceholder) {
+    const navbarType = navbarPlaceholder.dataset.navbarType || "white";
 
-        fetch("/components/navbar.html?v=" + Date.now())
-            .then(response => {
-                if (!response.ok) {
-                    throw new Error("Navbar not found: " + response.status);
-                }
-                return response.text();
-            })
-            .then(data => {
-                const tempDiv = document.createElement("div");
-                tempDiv.innerHTML = data;
+    fetch("/components/navbar.html?v=" + Date.now())
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("Navbar not found: " + response.status);
+            }
+            return response.text();
+        })
+        .then(data => {
+            const tempDiv = document.createElement("div");
+            tempDiv.innerHTML = data;
 
-                const chosen = tempDiv.querySelector(
-                    navbarType === "black" ? "#navbar-black" : "#navbar-white"
-                );
+            const chosen = tempDiv.querySelector(
+                navbarType === "black" ? "#navbar-black" : "#navbar-white"
+            );
 
-                if (!chosen) {
-                    console.error("Navbar element not found:", navbarType);
-                    return;
-                }
+            if (!chosen) {
+                console.error("Navbar element not found");
+                return;
+            }
 
-                navbarPlaceholder.replaceChildren(chosen);
+            navbarPlaceholder.replaceChildren(chosen);
 
-                // Update navbar background on scroll
-                const updateNavbar = () => {
-                    const isScrolled = window.scrollY > 20;
-                    chosen.classList.toggle("is-scrolled", isScrolled);
-                };
+            const updateNavbar = () => {
+                chosen.classList.toggle("is-scrolled", window.scrollY > 20);
+            };
 
-                // Attach only one scroll listener
-                window.addEventListener("scroll", updateNavbar, { passive: true });
+            // Initialisation immédiate
+            updateNavbar();
 
-                // Apply the correct state immediately
-                updateNavbar();
+            // Écoute du scroll
+            window.addEventListener("scroll", updateNavbar, { passive: true });
 
-                // Apply translations
-                if (window.applyLanguage) {
-                    window.applyLanguage(navbarPlaceholder);
-                }
+            console.log("Navbar initialisée :", navbarType);
+            console.log("Scroll actuel :", window.scrollY);
 
-                console.log("Navbar loaded:", navbarType);
-                console.log("Scroll listener active");
-            })
-            .catch(error => {
-                console.error("Navbar fetch error:", error);
-            });
-    }
+            if (window.applyLanguage) {
+                window.applyLanguage(navbarPlaceholder);
+            }
+        })
+        .catch(error => console.error("Navbar fetch error:", error));
+}
 
 
     // -------------------------------
