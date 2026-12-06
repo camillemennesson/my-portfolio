@@ -258,7 +258,7 @@
         <!-- Button to read the next case study -->
         <div class="button-container">
           <a
-            href="/audion"
+            href="/soliguide"
             class="btn btn--case-study"
             data-i18n="riseup.nextCaseStudy">
             Read the next case study
