@@ -115,7 +115,7 @@
             </div>
 
             <div class="project" id="mavoie">
-                <a href="mavoie.php">
+                <a href="/mavoie">
                     <img src="images/hero/mavoie.jpeg" class="project-image" alt="mavoie">
                     <h3 data-i18n="work.mavoie">MaVoie.org - Refonte UX et UI du site web</h3>
                 </a>
