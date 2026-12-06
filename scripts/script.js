@@ -57,50 +57,56 @@ document.addEventListener("DOMContentLoaded", function () {
         .catch(err => console.error("Footer fetch error:", err));
 
     // -------------------------------
-    // FLOATING NAV (fetch + précédent/suivant + état actif)
-    // -------------------------------
-    // L'ordre ici = l'ordre de navigation entre case studies
-    const projects = ["/audion", "/riseup", "/mavoie", "/soliguide"];
+  // FLOATING NAV
+const projects = ["/audion", "/riseup", "/mavoie", "/soliguide"];
 
-    function setupFloatingNav() {
-        // Page courante, sans extension et sans tenir compte de la casse
-        const clean = s => s.replace(/\.php$/i, "").toLowerCase();
-        const current = clean(location.pathname.split("/").pop());
-        const i = projects.findIndex(p => clean(p) === current);
+function setupFloatingNav() {
+    const current = window.location.pathname
+        .replace(/\/+$/, "")
+        .split("/")
+        .pop()
+        .replace(/\.php$/i, "")
+        .toLowerCase();
 
-        if (i !== -1) {
-            const prev = document.getElementById("link-prev");
-            const next = document.getElementById("link-next");
+    const i = projects.findIndex(
+        project => project.replace("/", "").toLowerCase() === current
+    );
 
-            if (prev && i > 0) {
-                prev.href = projects[i - 1];
-                prev.hidden = false;
-            }
-            if (next && i < projects.length - 1) {
-                next.href = projects[i + 1];
-                next.hidden = false;
-            }
-        }
+    const prev = document.getElementById("link-prev");
+    const next = document.getElementById("link-next");
 
-        // État actif (doit tourner APRÈS l'injection du menu)
-        document.querySelectorAll(".nav-link").forEach(link => {
-            if (link.href === window.location.href) {
-                link.classList.add("active");
-                link.setAttribute("aria-current", "page");
-            }
-        });
+    if (prev && i > 0) {
+        prev.href = projects[i - 1];
+        prev.hidden = false;
     }
 
-    fetch("/components/floating-nav.html")
-        .then(res => res.text())
-        .then(data => {
-            const floatingNavPlaceholder = document.getElementById("floating-nav-placeholder");
-            if (!floatingNavPlaceholder) return;
-            floatingNavPlaceholder.innerHTML = data;
-            applyLanguage(floatingNavPlaceholder);
-            setupFloatingNav();
-        })
-        .catch(err => console.error("Floating nav fetch error:", err));
+    if (next && i !== -1 && i < projects.length - 1) {
+        next.href = projects[i + 1];
+        next.hidden = false;
+    }
+}
+
+fetch("/components/floating-nav.html")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Floating nav not found: " + response.status);
+        }
+        return response.text();
+    })
+    .then(data => {
+        const placeholder = document.getElementById("floating-nav-placeholder");
+
+        if (!placeholder) return;
+
+        placeholder.innerHTML = data;
+
+        if (window.applyLanguage) {
+            window.applyLanguage(placeholder);
+        }
+
+        setupFloatingNav();
+    })
+    .catch(error => console.error("Floating nav error:", error));
 
     // -------------------------------
     // RISEUP .step CLICK HANDLER
