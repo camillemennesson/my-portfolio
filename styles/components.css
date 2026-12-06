@@ -618,3 +618,45 @@ body {
   align-items: center;
   gap: 1.5rem;
 }
+
+/* ===============================
+   NAVBAR — STICKY & SCROLL EFFECT
+================================ */
+
+/* Navbar always stays at the top */
+.navbar-white,
+.navbar-black {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    transition:
+        background-color 0.3s ease,
+        backdrop-filter 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Default state */
+.navbar-white {
+    background-color: transparent;
+}
+
+.navbar-black {
+    background-color: var(--spotify-bg);
+}
+
+/* White navbar — scrolled state */
+.navbar-white.is-scrolled {
+    background-color: rgba(247, 246, 235, 0.92) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Black navbar — scrolled state */
+.navbar-black.is-scrolled {
+    background-color: rgba(20, 20, 20, 0.92) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
