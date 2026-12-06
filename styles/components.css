@@ -158,7 +158,7 @@ html.is-language-fading {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 2rem;
+    padding: 1.25rem;
     transition: background-color 0.2s ease;
 }
 
@@ -200,10 +200,6 @@ html.is-language-fading {
     }
 }
 
-
-.navbar-black .button {
-  background-color: var(--spotifypurple);
-}
 
 .nav__data {
   height: 100%;
