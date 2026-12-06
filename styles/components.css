@@ -155,59 +155,53 @@ html.is-language-fading {
 /* Navbar default state */
 .navbar-white,
 .navbar-black {
-    position: relative;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    transition:
-        background-color 0.3s ease,
-        backdrop-filter 0.3s ease,
-        box-shadow 0.3s ease;
+    padding: 1.2rem 5rem;
+    transition: background-color 0.2s ease;
 }
 
-/* White navbar */
 .navbar-white {
-    margin: 0;
-    padding: 1rem 5rem;
     background-color: transparent;
+    color: #222;
 }
 
-/* Black navbar */
-.navbar-black {
-    padding: 1rem 3rem;
-    background-color: var(--spotify-bg);
-    color: #ffffff;
-}
-
-/* Scrolled — white navbar */
 .navbar-white.is-scrolled {
-    background-color: rgba(247, 246, 235, 0.97);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
-    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    background-color: #F7F6EB;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-/* Scrolled — black navbar */
-.navbar-black.is-scrolled {
-    background-color: rgba(20, 20, 20, 0.96);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+/* NAVIGATION LINKS */
+
+.nav__list {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-/* Mobile */
+.nav__link {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* MOBILE */
+
 @media (max-width: 768px) {
-    .navbar-white {
-        padding: 1rem 1.5rem;
-        justify-content: center;
-    }
-
+    .navbar-white,
     .navbar-black {
         padding: 1rem 1.5rem;
     }
+
+    .nav__list {
+        gap: 1rem;
+    }
 }
+
 
 .navbar-black .button {
   background-color: var(--spotifypurple);
@@ -219,8 +213,6 @@ html.is-language-fading {
   justify-content: space-between;
   align-items: center;
 }
-
-
 
 .nav__mobile  {
   width: 100%;
@@ -235,35 +227,6 @@ html.is-language-fading {
   overflow: hidden; /* Prevent overflow */
   transition: max-height 0.5s ease; /* Smooth transition */
 } 
-
-.nav__list {
-  list-style: none; /* Remove default list styling */
-  padding: 0; /* Remove default padding */
-  margin: 0; /* Remove default margin */
-  display: flex; /* Use Flexbox for the list items */
-  align-items: center;
-  justify-content: center;
-}
-
-.nav__list li {
-  margin-right: 8px; /* Space between items */
-}
-
-.nav__list a {
-margin: 0;
-  font-size: 1rem;
-}
-
-.nav__list li:last-child {
-  margin-right: 0; /* Remove margin from the last item */
-}
-
-.nav__link {
-  text-decoration: none; /* Remove underline from links */
-  color: inherit; /* Inherit color from parent */
-  font-weight: 500; /* Optional: set font weight */
-  font-size: 1rem;
-}
 
 .nav__link:hover {
   color: #8b95f0; /* Change to your desired hover color */
