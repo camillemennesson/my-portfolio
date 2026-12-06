@@ -257,7 +257,7 @@
 </div>
  <script src="scripts/i18n.js"></script>
 
-<script src="/scripts/script.js?v=4"></script>
+<script src="/scripts/script.js?v=7"></script>
  
 </body>
 </html>

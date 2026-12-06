@@ -275,7 +275,7 @@
         <i class="bi bi-arrow-up-circle-fill"></i>
     </button>
     <script src="scripts/i18n.js"></script>
-    <script src="/scripts/script.js?v=4"></script>
+    <script src="/scripts/script.js?v=7"></script>
 
 
 </body>
