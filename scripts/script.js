@@ -21,40 +21,106 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // -------------------------------
-    // NAVBAR & FOOTER FETCH
-    // -------------------------------
-    const navbarType = document.getElementById("navbar-placeholder")?.getAttribute("data-navbar-type");
-    const footerType = document.getElementById("footer-placeholder")?.getAttribute("data-footer-type");
+// NAVBAR & FOOTER FETCH
+// -------------------------------
 
-    fetch("/components/navbar.html?v=" + Date.now())
-        .then(res => res.text())
-        .then(data => {
-            const tempDiv = document.createElement("div");
-            tempDiv.innerHTML = data;
-            const navbarWhite = tempDiv.querySelector("#navbar-white");
-            const navbarBlack = tempDiv.querySelector("#navbar-black");
-            const navbarPlaceholder = document.getElementById("navbar-placeholder");
-            if (!navbarPlaceholder) return;
-            const chosen = navbarType === "black" ? navbarBlack : navbarWhite;
-            if (chosen) {navbarPlaceholder.appendChild(chosen);
-            if (window.applyLanguage) applyLanguage(navbarPlaceholder);}      
-          })
-        .catch(err => console.error("Navbar fetch error:", err));
+const navbarType = document
+    .getElementById("navbar-placeholder")
+    ?.getAttribute("data-navbar-type");
 
-    fetch("/components/footer.html")
-        .then(res => res.text())
-        .then(data => {
-            const tempDiv = document.createElement("div");
-            tempDiv.innerHTML = data;
-            const footerWhite = tempDiv.querySelector("#footer-white");
-            const footerBlack = tempDiv.querySelector("#footer-black");
-            const footerPlaceholder = document.getElementById("footer-placeholder");
-            if (!footerPlaceholder) return;
-            const chosen = footerType === "black" ? footerBlack : footerWhite;
-            if (chosen) {footerPlaceholder.appendChild(chosen);
-            if (window.applyLanguage) applyLanguage(footerPlaceholder);}
-        })
-        .catch(err => console.error("Footer fetch error:", err));
+const footerType = document
+    .getElementById("footer-placeholder")
+    ?.getAttribute("data-footer-type");
+
+
+// -------------------------------
+// NAVBAR
+// -------------------------------
+
+fetch("/components/navbar.html?v=" + Date.now())
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Navbar not found: " + response.status);
+        }
+        return response.text();
+    })
+    .then(data => {
+        const tempDiv = document.createElement("div");
+        tempDiv.innerHTML = data;
+
+        const navbarWhite = tempDiv.querySelector("#navbar-white");
+        const navbarBlack = tempDiv.querySelector("#navbar-black");
+
+        const navbarPlaceholder = document.getElementById("navbar-placeholder");
+
+        if (!navbarPlaceholder) return;
+
+        const chosen = navbarType === "black"
+            ? navbarBlack
+            : navbarWhite;
+
+        if (!chosen) return;
+
+        navbarPlaceholder.appendChild(chosen);
+
+        // Apply current language
+        if (window.applyLanguage) {
+            window.applyLanguage(navbarPlaceholder);
+        }
+
+        // Add blur effect when scrolling
+        const updateNavbar = () => {
+            chosen.classList.toggle("is-scrolled", window.scrollY > 20);
+        };
+
+        window.addEventListener("scroll", updateNavbar, { passive: true });
+
+        // Check scroll position on page load
+        updateNavbar();
+    })
+    .catch(error => {
+        console.error("Navbar fetch error:", error);
+    });
+
+
+// -------------------------------
+// FOOTER
+// -------------------------------
+
+fetch("/components/footer.html")
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Footer not found: " + response.status);
+        }
+        return response.text();
+    })
+    .then(data => {
+        const tempDiv = document.createElement("div");
+        tempDiv.innerHTML = data;
+
+        const footerWhite = tempDiv.querySelector("#footer-white");
+        const footerBlack = tempDiv.querySelector("#footer-black");
+
+        const footerPlaceholder = document.getElementById("footer-placeholder");
+
+        if (!footerPlaceholder) return;
+
+        const chosen = footerType === "black"
+            ? footerBlack
+            : footerWhite;
+
+        if (!chosen) return;
+
+        footerPlaceholder.appendChild(chosen);
+
+        // Apply current language
+        if (window.applyLanguage) {
+            window.applyLanguage(footerPlaceholder);
+        }
+    })
+    .catch(error => {
+        console.error("Footer fetch error:", error);
+    });
 
     // -------------------------------
   // FLOATING NAV
