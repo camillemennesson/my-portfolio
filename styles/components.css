@@ -168,7 +168,9 @@ html.is-language-fading {
 }
 
 .navbar-white.is-scrolled {
-    background-color: #ffffff;
+    background-color: rgba(247, 246, 235, 0.82);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
 }
 
 /* NAVIGATION LINKS */
