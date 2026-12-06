@@ -63,8 +63,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 // Scroll effect
                 const updateNavbar = () => {
-                    chosen.classList.toggle("is-scrolled", window.scrollY > 20);
-                };
+    const scrolled = window.scrollY > 20;
+
+    chosen.classList.toggle("is-scrolled", scrolled);
+
+    console.log("Scroll detected:", window.scrollY);
+    console.log("Navbar is-scrolled:", chosen.classList.contains("is-scrolled"));
+};
+
+window.addEventListener("scroll", updateNavbar, { passive: true });
+
+updateNavbar();
+
+console.log("Navbar loaded. Scroll listener attached.");
 
                 window.addEventListener("scroll", updateNavbar, { passive: true });
                 updateNavbar();
