@@ -68,15 +68,17 @@ fetch("/components/navbar.html?v=" + Date.now())
             window.applyLanguage(navbarPlaceholder);
         }
 
-        // Add blur effect when scrolling
-        const updateNavbar = () => {
-            chosen.classList.toggle("is-scrolled", window.scrollY > 20);
-        };
+      // Scroll effect
+const updateNavbar = () => {
+    if (window.scrollY > 20) {
+        chosen.classList.add("is-scrolled");
+    } else {
+        chosen.classList.remove("is-scrolled");
+    }
+};
 
-        window.addEventListener("scroll", updateNavbar, { passive: true });
-
-        // Check scroll position on page load
-        updateNavbar();
+window.addEventListener("scroll", updateNavbar, { passive: true });
+updateNavbar();
     })
     .catch(error => {
         console.error("Navbar fetch error:", error);
