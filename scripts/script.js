@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // FLOATING NAV (fetch + précédent/suivant + état actif)
     // -------------------------------
     // L'ordre ici = l'ordre de navigation entre case studies
-    const projects = ["audion.php", "riseup.php", "mavoie.php", "soliguide.php"];
+    const projects = ["/audion", "/riseup", "/mavoie", "/soliguide"];
 
     function setupFloatingNav() {
         // Page courante, sans extension et sans tenir compte de la casse

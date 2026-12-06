@@ -189,7 +189,7 @@
         <div class="button-container">
           <div class="button-container">
             <a
-                href="Soliguide.php"
+                href="/soliguide"
                 class="btn btn--case-study"
                 data-i18n="audion.nextCaseStudy">
                 Lire le prochain case study

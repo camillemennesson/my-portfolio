@@ -318,7 +318,7 @@
 <section id="case-study-footer">
         <!-- Button to read the next case study -->
         <div class="button-container">
-            <a href="index.php"
+            <a href="/index"
             class="button case-study-button">Back to home</a>
         </div>
         <div id="footer-placeholder" data-footer-type="white"></div>
