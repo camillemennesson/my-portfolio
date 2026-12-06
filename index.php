@@ -26,7 +26,7 @@
      <!-- Styleguide CSS -->
     <link rel="stylesheet" type="text/css" href="<?php echo 'styles/styleguide.css?='.time(); ?>">
      <!-- Components CSS -->
-    <link rel="stylesheet" type="text/css" href="<?php echo 'styles/components.css?='.time(); ?>">
+    <link rel="stylesheet" type="text/css" href="<?php echo 'styles/components.css?v=7'.time(); ?>">
     <!-- Main CSS -->
     <link rel="stylesheet" type="text/css" media="all" href="<?php echo 'styles/style.css?='.time(); ?>"/>
     <!-- Bootstrap Icons -->
@@ -190,7 +190,7 @@
 
 <div id="footer-placeholder" data-footer-type="white"></div>
 <script src="scripts/i18n.js"></script>
-<script src="scripts/script.js?=v4"></script>
+<script src="scripts/script.js?=v7"></script>
 
 </body>
 
