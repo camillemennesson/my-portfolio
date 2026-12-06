@@ -190,7 +190,7 @@
 
 <div id="footer-placeholder" data-footer-type="white"></div>
 <script src="scripts/i18n.js"></script>
-<script src="scripts/script.js?=v3"></script>
+<script src="scripts/script.js?=v4"></script>
 
 </body>
 
