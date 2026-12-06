@@ -80,7 +80,7 @@
         </div>
 
             <div id="audion" class="project">
-                <a href="Audion.php">
+                <a href="audion.php">
                     <div class="project-image-wrap">
                         <img src="images/audion/cover.png" class="project-image" alt="audion">
                         <div class="project-tags">
@@ -94,7 +94,7 @@
             </div>
 
             <div id="riseup" class="project">
-                <a href="Riseup.php">
+                <a href="riseup.php">
                     <div class="project-image-wrap">
                         <img src="images/riseupcover.jpg" class="project-image" alt="riseup">
                         <div class="project-tags">
@@ -115,14 +115,14 @@
             </div>
 
             <div class="project" id="mavoie">
-                <a href="Mavoie.php">
+                <a href="mavoie.php">
                     <img src="images/hero/mavoie.jpeg" class="project-image" alt="mavoie">
                     <h3 data-i18n="work.mavoie">MaVoie.org - Refonte UX et UI du site web</h3>
                 </a>
             </div>
 
             <div class="project" id="soliguide">
-                <a href="Soliguide.php">
+                <a href="soliguide.php">
                     <div class="project-image-wrap">
                         <img src="images/soliguide.webp" class="project-image" alt="soliguide">
                         <div class="project-tags">
