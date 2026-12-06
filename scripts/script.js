@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const navbarType = document.getElementById("navbar-placeholder")?.getAttribute("data-navbar-type");
     const footerType = document.getElementById("footer-placeholder")?.getAttribute("data-footer-type");
 
-    fetch("components/navbar.html?v=" + Date.now())
+    fetch("/components/navbar.html?v=" + Date.now())
         .then(res => res.text())
         .then(data => {
             const tempDiv = document.createElement("div");
@@ -41,7 +41,7 @@ document.addEventListener("DOMContentLoaded", function () {
           })
         .catch(err => console.error("Navbar fetch error:", err));
 
-    fetch("components/footer.html")
+    fetch("/components/footer.html")
         .then(res => res.text())
         .then(data => {
             const tempDiv = document.createElement("div");
@@ -91,7 +91,7 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    fetch("components/floating-nav.html")
+    fetch("/components/floating-nav.html")
         .then(res => res.text())
         .then(data => {
             const floatingNavPlaceholder = document.getElementById("floating-nav-placeholder");
