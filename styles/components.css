@@ -138,11 +138,12 @@ html.is-language-fading {
 
 
 /* NAVIGATION BAR */
-#navbar-placeholder {
+.navbar-white,
+.navbar-black {
     position: sticky;
     top: 0;
-    width: 100%;
     z-index: 1000;
+    width: 100%;
 }
 
 .navbar-white {
