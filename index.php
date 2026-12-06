@@ -80,7 +80,7 @@
         </div>
 
             <div id="audion" class="project">
-                <a href="audion.php">
+                <a href="/audion">
                     <div class="project-image-wrap">
                         <img src="images/audion/cover.png" class="project-image" alt="audion">
                         <div class="project-tags">
@@ -94,7 +94,7 @@
             </div>
 
             <div id="riseup" class="project">
-                <a href="riseup.php">
+                <a href="/riseup">
                     <div class="project-image-wrap">
                         <img src="images/riseupcover.jpg" class="project-image" alt="riseup">
                         <div class="project-tags">
@@ -122,7 +122,7 @@
             </div>
 
             <div class="project" id="soliguide">
-                <a href="soliguide.php">
+                <a href="/soliguide">
                     <div class="project-image-wrap">
                         <img src="images/soliguide.webp" class="project-image" alt="soliguide">
                         <div class="project-tags">
