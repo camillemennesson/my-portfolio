@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // -------------------------------
   // FLOATING NAV
-const projects = ["/audion", "/riseup", "/mavoie", "/soliguide"];
+const projects = ["/audion", "/riseup", "/soliguide"];
 
 function setupFloatingNav() {
     const current = window.location.pathname
