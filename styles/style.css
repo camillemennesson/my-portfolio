@@ -608,13 +608,7 @@ section {
     box-sizing: border-box;
 }
 
-.work-flex {
-    margin: 0 auto;       /* center horizontally */
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-}
+
 
 
 #osmia, #parents, #spotify, #catan, #bear {
@@ -1591,7 +1585,7 @@ color: white;
   gap: 20px;
   justify-content: center;
   margin: 0; /* Remove external margin */
-  padding: 6rem 6rem; /* Internal spacing only */
+  padding: 6rem 3rem; /* Internal spacing only */
   width: 100%;
   box-sizing: border-box;
   border-radius: 0;

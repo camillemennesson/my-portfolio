@@ -1,44 +1,94 @@
+
 <div class="navbar-white" id="navbar-white">
+
     <div class="nav__data">
         <a href="index" class="nav__Logo">
             Camille Mennesson
         </a>
-        <div class="lang-switch" role="group" aria-label="Langue" data-i18n-aria="nav.langgroup" data-active="fr">
-                <button
-                    type="button"
-                    class="btn btn--language"
-                    data-lang="fr"
-                    aria-pressed="true">
-                <img src="https://flagcdn.io/fr.svg" alt="" class="lang-flag">
-                FR
-                </button>
-                <button
-                    type="button"
-                    class="btn btn--language"
-                    data-lang="en"
-                    aria-pressed="false">
-                <img src="https://flagcdn.io/gb.svg" alt="" class="lang-flag">
-                EN
-                </button>
-                <span class="lang-switch__thumb" aria-hidden="true"></span>
-            </div>
     </div>
+
     <nav class="nav__menu" id="nav-menu">
         <ul class="nav__list">
+
+            <li>
+                <a class="nav__link" href="index#Work" data-i18n="nav.projects">
+                    Projets
+                </a>
+            </li>
+
+            <li>
+                <a class="nav__link" href="about" data-i18n="nav.about">
+                    À propos
+                </a>
+            </li>
+
+            <li class="language-dropdown" id="language-dropdown">
+
+                <button
+                    type="button"
+                    class="language-dropdown__toggle"
+                    id="language-toggle"
+                    aria-haspopup="true"
+                    aria-expanded="false"
+                    aria-label="Changer de langue"
+                    data-i18n-aria="nav.langgroup"
+                >
+                    <span class="language-dropdown__current">FR</span>
+                    <svg
+                        class="language-dropdown__chevron"
+                        width="12"
+                        height="12"
+                        viewBox="0 0 12 12"
+                        fill="none"
+                        aria-hidden="true"
+                    >
+                        <path d="M2.5 4.5L6 8L9.5 4.5"
+                            stroke="currentColor"
+                            stroke-width="1.2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+                </button>
+
+                <div class="language-dropdown__menu" id="language-menu" hidden>
+                    <button
+                        type="button"
+                        class="language-dropdown__option"
+                        data-lang="fr"
+                        aria-pressed="true"
+                    >
+                        Français
+                    </button>
+
+                    <button
+                        type="button"
+                        class="language-dropdown__option"
+                        data-lang="en"
+                        aria-pressed="false"
+                    >
+                        English
+                    </button>
+                </div>
+
+            </li>
+
+            <li>
+                <a
+                    class="btn"
+                    href="https://drive.google.com/file/d/1fWTPkF0VOonW9QhpfMBvalANBzIpMZ9t/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="nav.cv"
+                    data-i18n-href="nav.cvlink"
+                >
+                    Télécharger mon CV
+                </a>
+            </li>
+
             
-            <li><a class="nav__link" href="index#Work" data-i18n="nav.projects">Projets</a> </li>
-            <li><a class="nav__link" href="about" data-i18n="nav.about">À propos</a></li>
-            <a
-                class="btn"
-                href="https://drive.google.com/file/d/1fWTPkF0VOonW9QhpfMBvalANBzIpMZ9t/view"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="nav.cv"
-                data-i18n-href="nav.cvlink"
-            >
-            Télécharger mon CV
-            </a>   
-            
+
         </ul>
     </nav>
+
 </div>

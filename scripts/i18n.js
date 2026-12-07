@@ -1,3 +1,4 @@
+
 (function () {
   const SUPPORTED = ["fr", "en"];
   const DEFAULT = "fr";
@@ -5,118 +6,259 @@
   let dict = null;
   let current = DEFAULT;
 
-  // Saved choice first, then browser language, then French
+  // -------------------------------
+  // LANGUAGE DETECTION
+  // -------------------------------
+
   function detect() {
     let saved = null;
-    try { saved = localStorage.getItem("lang"); } catch (e) {}
+
+    try {
+      saved = localStorage.getItem("lang");
+    } catch (e) {}
+
     if (SUPPORTED.includes(saved)) return saved;
-    return (navigator.language || "").toLowerCase().startsWith("en") ? "en" : DEFAULT;
+
+    return (navigator.language || "").toLowerCase().startsWith("en")
+      ? "en"
+      : DEFAULT;
   }
+
+  // -------------------------------
+  // LOAD TRANSLATIONS
+  // -------------------------------
 
   async function load(lang) {
     if (!cache[lang]) {
       const res = await fetch("lang/" + lang + ".json");
-      if (!res.ok) throw new Error("Cannot load lang/" + lang + ".json");
+
+      if (!res.ok) {
+        throw new Error("Cannot load lang/" + lang + ".json");
+      }
+
       cache[lang] = await res.json();
     }
+
     return cache[lang];
   }
 
-  // Fills in every tagged element inside `root` (the whole page by default)
+  // -------------------------------
+  // APPLY TRANSLATIONS
+  // -------------------------------
+
   function applyLanguage(root) {
     root = root || document;
+
     if (!dict) return;
 
     root.querySelectorAll("[data-i18n]").forEach(function (el) {
       const key = el.getAttribute("data-i18n");
-      if (key in dict) el.textContent = dict[key];
-      else console.warn("Missing translation key:", key);
+
+      if (key in dict) {
+        el.textContent = dict[key];
+      } else {
+        console.warn("Missing translation key:", key);
+      }
     });
 
     root.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
       const key = el.getAttribute("data-i18n-alt");
-      if (key in dict) el.setAttribute("alt", dict[key]);
-      else console.warn("Missing translation key:", key);
+
+      if (key in dict) {
+        el.setAttribute("alt", dict[key]);
+      } else {
+        console.warn("Missing translation key:", key);
+      }
     });
 
     root.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
       const key = el.getAttribute("data-i18n-aria");
-      if (key in dict) el.setAttribute("aria-label", dict[key]);
-      else console.warn("Missing translation key:", key);
+
+      if (key in dict) {
+        el.setAttribute("aria-label", dict[key]);
+      } else {
+        console.warn("Missing translation key:", key);
+      }
     });
 
-      root.querySelectorAll("[data-i18n-href]").forEach(function (el) {
+    root.querySelectorAll("[data-i18n-href]").forEach(function (el) {
       const key = el.getAttribute("data-i18n-href");
-      if (key in dict) el.setAttribute("href", dict[key]);
-      else console.warn("Missing translation key:", key);
-    });
 
-    root.querySelectorAll(".lang-switch").forEach(function (sw) {
-      sw.setAttribute("data-active", current);
-      sw.querySelectorAll("[data-lang]").forEach(function (b) {
-        b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === current));
-      });
+      if (key in dict) {
+        el.setAttribute("href", dict[key]);
+      } else {
+        console.warn("Missing translation key:", key);
+      }
     });
 
     root.querySelectorAll("[data-i18n-src]").forEach(function (el) {
-  const key = el.getAttribute("data-i18n-src");
-  if (key in dict) {
-    el.setAttribute("src", dict[key]);
-  } else {
-    console.warn("Missing translation key:", key);
+      const key = el.getAttribute("data-i18n-src");
+
+      if (key in dict) {
+        el.setAttribute("src", dict[key]);
+      } else {
+        console.warn("Missing translation key:", key);
+      }
+    });
+
+    // Update language dropdown
+    root.querySelectorAll(".language-dropdown").forEach(function (dropdown) {
+      const currentLabel = dropdown.querySelector(
+        ".language-dropdown__current"
+      );
+
+      if (currentLabel) {
+        currentLabel.textContent = current.toUpperCase();
+      }
+
+      dropdown.querySelectorAll("[data-lang]").forEach(function (button) {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.getAttribute("data-lang") === current)
+        );
+      });
+    });
   }
-});
 
+  // -------------------------------
+  // CHANGE LANGUAGE
+  // -------------------------------
+
+  async function setLanguage(lang) {
+    if (!SUPPORTED.includes(lang)) return;
+
+    if (lang === current && dict) return;
+
+    let nextDict;
+
+    try {
+      nextDict = await load(lang);
+    } catch (err) {
+      console.error(err);
+      return;
+    }
+
+    const html = document.documentElement;
+
+    // Fade out
+    html.classList.add("is-language-fading");
+
+    await new Promise(function (resolve) {
+      setTimeout(resolve, 200);
+    });
+
+    // Update language
+    dict = nextDict;
+    current = lang;
+
+    try {
+      localStorage.setItem("lang", lang);
+    } catch (e) {}
+
+    html.lang = lang;
+
+    applyLanguage();
+
+    // Fade back in
+    requestAnimationFrame(function () {
+      html.classList.remove("is-language-fading");
+    });
   }
 
- async function setLanguage(lang) {
-  if (!SUPPORTED.includes(lang)) return;
-  if (lang === current && dict) return; // 👈 changed: don't skip if dict never loaded
-  let nextDict;
+  // -------------------------------
+  // DROPDOWN INTERACTIONS
+  // -------------------------------
 
-  try {
-    nextDict = await load(lang);
-  } catch (err) {
-    console.error(err);
-    return;
+  function closeDropdown(dropdown) {
+    if (!dropdown) return;
+
+    const toggle = dropdown.querySelector(".language-dropdown__toggle");
+    const menu = dropdown.querySelector(".language-dropdown__menu");
+
+    dropdown.classList.remove("is-open");
+
+    if (toggle) {
+      toggle.setAttribute("aria-expanded", "false");
+    }
+
+    if (menu) {
+      menu.hidden = true;
+    }
   }
 
-  const html = document.documentElement;
+  document.addEventListener("click", function (e) {
+    const dropdown = e.target.closest(".language-dropdown");
 
-  // Fade out
-  html.classList.add("is-language-fading");
+    // Click on dropdown toggle
+    if (dropdown && e.target.closest(".language-dropdown__toggle")) {
+      const toggle = dropdown.querySelector(".language-dropdown__toggle");
+      const menu = dropdown.querySelector(".language-dropdown__menu");
 
-  await new Promise(resolve => setTimeout(resolve, 200));
+      const isOpen = dropdown.classList.toggle("is-open");
 
-  // Update language
-  dict = nextDict;
-  current = lang;
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      menu.hidden = !isOpen;
 
-  try {
-    localStorage.setItem("lang", lang);
-  } catch (e) {}
+      return;
+    }
 
-  html.lang = lang;
-  applyLanguage();
+    // Click on a language option
+    if (dropdown) {
+      const option = e.target.closest(".language-dropdown__option");
 
-  // Fade back in
-  requestAnimationFrame(() => {
-    html.classList.remove("is-language-fading");
+      if (option) {
+        const lang = option.getAttribute("data-lang");
+
+        setLanguage(lang);
+        closeDropdown(dropdown);
+
+        return;
+      }
+    }
+
+    // Click outside: close all dropdowns
+    document.querySelectorAll(".language-dropdown.is-open").forEach(
+      closeDropdown
+    );
   });
-}
+
+  // Close dropdown with Escape
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+
+    document.querySelectorAll(".language-dropdown.is-open").forEach(
+      function (dropdown) {
+        closeDropdown(dropdown);
+
+        const toggle = dropdown.querySelector(
+          ".language-dropdown__toggle"
+        );
+
+        if (toggle) toggle.focus();
+      }
+    );
+  });
+
+  // -------------------------------
+  // GLOBAL FUNCTIONS
+  // -------------------------------
 
   window.applyLanguage = applyLanguage;
   window.setLanguage = setLanguage;
-  window.getLanguage = function () { return current; };
+  window.getLanguage = function () {
+    return current;
+  };
 
-  document.addEventListener("click", function (e) {
-    const btn = e.target.closest(".lang-switch [data-lang]");
-    if (btn) setLanguage(btn.getAttribute("data-lang"));
-  });
+  // -------------------------------
+  // INITIALIZATION
+  // -------------------------------
 
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { setLanguage(detect()); });
+    document.addEventListener("DOMContentLoaded", function () {
+      setLanguage(detect());
+    });
   } else {
     setLanguage(detect());
   }
+
 })();

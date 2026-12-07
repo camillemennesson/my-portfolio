@@ -1,135 +1,80 @@
 @import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
 
-/* ========================================
-   LANGUAGE SWITCH
-======================================== */
+/* --------------------------------
+   LANGUAGE DROPDOWN
+-------------------------------- */
 
-.lang-switch {
-  --switch-text: #222222;
-  --switch-muted: #777777;
-  --switch-underline: #222222;
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 18px;
-  padding: 6px 0;
-  width: max-content;
+.language-dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-left: 8px;
 }
 
-/* Language labels */
-.lang-switch .btn--language {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  padding: 0;
-  margin: 0;
-  border: none;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  gap: 4px;
-  color: var(--switch-muted);
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1;
-  text-decoration: none;
-  cursor: pointer;
-
-  transition: color 200ms ease;
+.language-dropdown__toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 4px;
+    border: none;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
 }
 
-/* Active language */
-.lang-switch .btn--language[aria-pressed="true"] {
-  color: var(--switch-text);
-  font-weight: 600;
+.language-dropdown__toggle:hover {
+    opacity: 0.65;
 }
 
-/* Hover */
-.lang-switch .btn--language:hover {
-  color: var(--switch-text);
+.language-dropdown__chevron {
+    transition: transform 0.2s ease;
 }
 
-/* Animated underline */
-.lang-switch__thumb {
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 42px;
-  height: 2px;
-  background: var(--switch-underline);
-  border-radius: 2px;
-  pointer-events: none;
-  transform: translateX(0);
-  transition:
-    transform 350ms cubic-bezier(0.22, 1, 0.36, 1),
-    background-color 200ms ease;
+.language-dropdown.is-open .language-dropdown__chevron {
+    transform: rotate(180deg);
 }
 
-/* Move underline to EN */
-.lang-switch[data-active="en"] .lang-switch__thumb {
-  transform: translateX(60px);
-  
+.language-dropdown__menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    z-index: 1000;
+    min-width: 125px;
+    padding: 5px;
+    background: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
 }
 
-
-/* White navbar */
-.navbar-white .lang-switch {
-  --switch-text: #222222;
-  --switch-muted: #777777;
-  --switch-underline: #222222;
+.language-dropdown__menu[hidden] {
+    display: none;
 }
 
-/* Black navbar */
-.navbar-black .lang-switch {
-  --switch-text: #F7F6EB;
-  --switch-muted: #A8A8A0;
-  --switch-underline: #F7F6EB;
+.language-dropdown__option {
+    display: block;
+    width: 100%;
+    padding: 9px 10px;
+    border: none;
+    border-radius: 5px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.2s ease;
 }
 
-/* Keyboard accessibility */
-.lang-switch .btn--language:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 5px;
-  border-radius: 2px;
+.language-dropdown__option:hover {
+    background: #f5f5f5;
 }
 
-/* Respect reduced-motion preferences */
-@media (prefers-reduced-motion: reduce) {
-  .lang-switch .btn--language,
-  .lang-switch__thumb {
-    transition: none;
-  }
-}
-
-html {
-  transition: opacity 250ms ease-in-out;
-}
-
-html.is-language-fading {
-  opacity: 0.65;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    transition: none;
-  }
-}
-
-.lang-switch .btn--language {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-}
-
-.lang-flag {
-  width: 16px;
-  height: 12px;
-  object-fit: cover;
-  border-radius: 2px;
-  display: block;
+.language-dropdown__option[aria-pressed="true"] {
+    font-weight: 600;
 }
 
 /* Navigation Bar Styles */
