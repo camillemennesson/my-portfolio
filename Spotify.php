@@ -152,10 +152,10 @@
         > 
         <i class="bi bi-arrow-up-circle-fill"></i>
     </button>
-<script src="scripts/i18n.js"></script>
 
-    <script src="scripts/script.js"></script>
-
+<script src="<?= asset('scripts/i18n.js') ?>"></script>
+<script src="<?= asset('scripts/script.js') ?>"></script>
+ 
 </div>
 
 </body>
