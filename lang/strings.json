@@ -1,0 +1,614 @@
+{
+  "nav.prev": {
+    "fr": "Précédent",
+    "en": "Previous"
+  },
+  "nav.next": {
+    "fr": "Suivant",
+    "en": "Next"
+  },
+  "nav.home": {
+    "fr": "Accueil",
+    "en": "Home"
+  },
+  "intro.title": {
+    "fr": "UX/UI designer pour produits web et mobile.",
+    "en": "UX/UI designer for web and mobile products."
+  },
+  "intro.text": {
+    "fr": "De la recherche utilisateur à l'intégration, je conçois avec les objectifs business en tête. Ex-marketing chez Gameloft et Google.",
+    "en": "From user research to implementation, I design with business goals in mind. Formerly in marketing at Gameloft and Google."
+  },
+  "intro.tick1": {
+    "fr": "Recherche utilisateur",
+    "en": "User research"
+  },
+  "intro.tick2": {
+    "fr": "Prototypage",
+    "en": "Prototyping"
+  },
+  "intro.stamp": {
+    "fr": "Vibe-coded from scratch",
+    "en": "I coded this site from scratch"
+  },
+  "work.artconfidential": {
+    "fr": "Artconfidential - Refonte UX/UI du dashboard et de l'espace artistes (en cours)",
+    "en": "Artconfidential - Dashboard & Artist portal redesign (in progress)"
+  },
+  "work.audion": {
+    "fr": "Audion - Landing page de campagne LinkedIn",
+    "en": "Audion - Landing page design"
+  },
+  "work.riseup": {
+    "fr": "Rise Up - Refonte du site web",
+    "en": "Rise Up - Website redesign"
+  },
+  "work.bear": {
+    "fr": "Bearwww - Création de landing page",
+    "en": "Bearwww - Landing page design"
+  },
+  "work.mavoie": {
+    "fr": "MaVoie.org - Refonte du site web",
+    "en": "MaVoie.org - Website redesign"
+  },
+  "work.soliguide": {
+    "fr": "Soliguide - Refonte de l'app mobile",
+    "en": "Soliguide - Mobile app redesign"
+  },
+  "work.osmia": {
+    "fr": "Osmia - Web design",
+    "en": "Osmia - Web design"
+  },
+  "work.catan": {
+    "fr": "Catan - Audit UX",
+    "en": "Catan - UX audit"
+  },
+  "work.spotify": {
+    "fr": "Spotify - App mobile : nouvelle fonctionnalité",
+    "en": "Spotify - Mobile app: new feature"
+  },
+  "work.parents": {
+    "fr": "Parents - App mobile",
+    "en": "Parents - Mobile app"
+  },
+  "contact.title": {
+    "fr": "Me contacter",
+    "en": "Contact me"
+  },
+  "contact.button": {
+    "fr": "Envoyer un email",
+    "en": "Send an email"
+  },
+  "nav.projects": {
+    "fr": "Projets",
+    "en": "Projects"
+  },
+  "nav.about": {
+    "fr": "À propos",
+    "en": "About"
+  },
+  "nav.cv": {
+    "fr": "Télécharger mon CV",
+    "en": "Download my resume"
+  },
+  "nav.langgroup": {
+    "fr": "Langue",
+    "en": "Language"
+  },
+  "nav.cvlink": {
+    "fr": "https://drive.google.com/file/d/1fWTPkF0VOonW9QhpfMBvalANBzIpMZ9t/view",
+    "en": "https://drive.google.com/file/d/1FNx7qc_chPM7JrliuWzn1LczEQ1kdnYh/view"
+  },
+  "footer.projects": {
+    "fr": "Projets",
+    "en": "Projects"
+  },
+  "footer.about": {
+    "fr": "À propos",
+    "en": "About"
+  },
+  "footer.contact": {
+    "fr": "Contact",
+    "en": "Contact"
+  },
+  "footer.cv": {
+    "fr": "Télécharger mon CV",
+    "en": "Download my resume"
+  },
+  "about.metaTitle": {
+    "fr": "À propos",
+    "en": "About"
+  },
+  "about.title": {
+    "fr": "À propos",
+    "en": "About"
+  },
+  "about.cv": {
+    "fr": "Télécharger mon CV",
+    "en": "Download my resume"
+  },
+  "about.cvlink": {
+    "fr": "https://drive.google.com/file/d/1fWTPkF0VOonW9QhpfMBvalANBzIpMZ9t/view",
+    "en": "https://drive.google.com/file/d/1FNx7qc_chPM7JrliuWzn1LczEQ1kdnYh/view"
+  },
+  "about.cvImageAlt": {
+    "fr": "CV",
+    "en": "Resume"
+  },
+  "about.cvImage": {
+    "fr": "images/cv-fr-sept-2026.png",
+    "en": "images/cv-en-sept-2026.png"
+  },
+  "about.doodleAlt": {
+    "fr": "Deux personnages dessinés qui se serrent la main",
+    "en": "Two illustrated characters shaking hands"
+  },
+  "about.timeline.2026.title": {
+    "fr": "Design, intégration & performance web",
+    "en": "Web design, development & performance"
+  },
+  "about.timeline.2026.text": {
+    "fr": "Évolution vers un profil plus hybride, à l’intersection du design, de l’intégration web et des enjeux de performance. Montée en compétences sur Webflow, le développement front-end, le tracking et les bonnes pratiques SEO.",
+    "en": "Expanding into a more hybrid role at the intersection of design, web development and performance. Building skills in Webflow, front-end development, tracking and SEO best practices."
+  },
+  "about.timeline.2025.title": {
+    "fr": "Design visuel",
+    "en": "Visual design"
+  },
+  "about.timeline.2025.text": {
+    "fr": "Conception d’assets statiques, de vidéos et de supports digitaux pour différents clients.",
+    "en": "Creating static assets, videos and digital content for a range of clients."
+  },
+  "about.timeline.2024.title": {
+    "fr": "Développement & autonomie technique",
+    "en": "Development & technical independence"
+  },
+  "about.timeline.2024.text": {
+    "fr": "Bases en HTML, CSS et JavaScript. Développement du portfolio de A à Z avec l’aide de l’IA.",
+    "en": "Building a foundation in HTML, CSS and JavaScript. Developing my portfolio from scratch with the help of AI."
+  },
+  "about.timeline.2023.title": {
+    "fr": "Recherche utilisateur",
+    "en": "User research"
+  },
+  "about.timeline.2023.text": {
+    "fr": "Étude terrain auprès de personnes en situation de précarité : entretiens, observation et atelier de co-conception.",
+    "en": "Field research with people experiencing social and economic hardship, including interviews, observation and a co-design workshop."
+  },
+  "about.timeline.2022.title": {
+    "fr": "Reconversion professionnelle & lancement en freelance",
+    "en": "Career change & freelance launch"
+  },
+  "about.timeline.2022.text": {
+    "fr": "Passage du marketing à l’UX/UI Design avec le bootcamp Ironhack. Premiers projets UX/UI pour des clients, de la compréhension des besoins au prototypage des interfaces.",
+    "en": "Transitioning from marketing to UX/UI design through the Ironhack bootcamp. First UX/UI projects, from understanding user needs to prototyping interfaces."
+  },
+  "audion.metaTitle": {
+    "fr": "Camille Mennesson Portfolio - Audion",
+    "en": "Camille Mennesson Portfolio - Audion"
+  },
+  "audion.title": {
+    "fr": "Audion : transformer un clic LinkedIn en lead",
+    "en": "Audion: Turning a LinkedIn Click into a Lead"
+  },
+  "audion.subtitle": {
+    "fr": "Pour le lancement d’Audion aux États-Unis, j’ai créé la landing page de leur campagne LinkedIn : design, textes et intégration Webflow.",
+    "en": "For Audion's US launch, I designed the landing page for its LinkedIn campaign, covering design, copywriting and Webflow implementation."
+  },
+  "audion.roleLabel": {
+    "fr": "Rôle",
+    "en": "Role"
+  },
+  "audion.role": {
+    "fr": "UX/UI DESIGN, COPYWRITING, INTÉGRATION WEBFLOW",
+    "en": "UX/UI DESIGN, COPYWRITING, WEBFLOW IMPLEMENTATION"
+  },
+  "audion.teamLabel": {
+    "fr": "Équipe",
+    "en": "Team"
+  },
+  "audion.team": {
+    "fr": "Chef de projet, SEO, SEA, tracking",
+    "en": "Project Manager, SEO, Paid Search, Tracking"
+  },
+  "audion.durationLabel": {
+    "fr": "Durée",
+    "en": "Duration"
+  },
+  "audion.duration": {
+    "fr": "6 SEMAINES",
+    "en": "6 WEEKS"
+  },
+  "audion.linkLabel": {
+    "fr": "Lien",
+    "en": "Link"
+  },
+  "audion.websiteLink": {
+    "fr": "Voir le site",
+    "en": "View website"
+  },
+  "audion.toolsLabel": {
+    "fr": "Outils",
+    "en": "Tools"
+  },
+  "audion.tocTitle": {
+    "fr": "Sommaire",
+    "en": "Table of contents"
+  },
+  "audion.tocContext": {
+    "fr": "Contexte",
+    "en": "Context"
+  },
+  "audion.tocStrategy": {
+    "fr": "Stratégie",
+    "en": "Strategy"
+  },
+  "audion.tocDecisions": {
+    "fr": "Décisions clés",
+    "en": "Key decisions"
+  },
+  "audion.tocResults": {
+    "fr": "Résultats",
+    "en": "Results"
+  },
+  "audion.contextTitle": {
+    "fr": "Contexte",
+    "en": "Context"
+  },
+  "audion.contextP1a": {
+    "fr": "Audion, une plateforme d'IA pour la publicité audio, se lance aux États-Unis avec une campagne de publicités LinkedIn ciblant les CMOs. L'appât : un livre blanc de 22 pages, le",
+    "en": "Audion, an AI-powered audio advertising platform, was launching in the US with a LinkedIn ad campaign targeting CMOs. The offer: a 22-page white paper, the"
+  },
+  "audion.contextP1b": {
+    "fr": ", sur la répartition des budgets média américains. Ma mission : concevoir la landing page où arrivent les clics, pour transformer ce trafic en leads qualifiés. Je suis intervenue uniquement sur cette page de campagne, pas sur le site officiel d'Audion.",
+    "en": ", exploring how US media budgets are allocated. My mission was to design the landing page visitors reached after clicking the ads and turn that traffic into qualified leads. I worked exclusively on this campaign page, not on Audion's main website."
+  },
+  "audion.contextP2": {
+    "fr": "Le chef de projet me briefait. J'ai travaillé avec le SEO, le SEA et le tracking, et validé les choix avec les CMOs et les sales d'Audion.",
+    "en": "I received the brief from the project manager and worked with the SEO, paid search and tracking teams. I also validated decisions with Audion's CMOs and sales team."
+  },
+  "audion.challenge1Title": {
+    "fr": "Un public mobile",
+    "en": "A mobile audience"
+  },
+  "audion.challenge1Text": {
+    "fr": "La plupart des utilisateurs de LinkedIn naviguent depuis leur téléphone : la page devait d'abord fonctionner sur mobile.",
+    "en": "Most LinkedIn users browse on their phones, so the page had to be designed for mobile first."
+  },
+  "audion.challenge2Title": {
+    "fr": "Une attention courte",
+    "en": "Limited attention"
+  },
+  "audion.challenge2Text": {
+    "fr": "Après un clic sur une pub, la page doit confirmer la promesse de la créa en quelques secondes.",
+    "en": "After clicking an ad, visitors need to see the creative's promise reinforced within seconds."
+  },
+  "audion.challenge3Title": {
+    "fr": "Des décideurs très sollicités",
+    "en": "Hard-to-reach decision-makers"
+  },
+  "audion.challenge3Text": {
+    "fr": "Convaincre un CMO de laisser ses coordonnées, pour une marque encore peu connue aux États-Unis.",
+    "en": "Convince CMOs to share their contact details for a brand that was still relatively unknown in the US."
+  },
+  "audion.challenge4Title": {
+    "fr": "Deux objectifs",
+    "en": "Two objectives"
+  },
+  "audion.challenge4Text": {
+    "fr": "Obtenir des leads avant tout, et faire découvrir Audion à ceux qui arrivent sur la page.",
+    "en": "Prioritise lead generation while introducing Audion to visitors who land on the page."
+  },
+  "audion.strategyTitle": {
+    "fr": "Stratégie",
+    "en": "Strategy"
+  },
+  "audion.strategy1Title": {
+    "fr": "Deux objectifs",
+    "en": "Two objectives"
+  },
+  "audion.strategy1Text": {
+    "fr": "Obtenir des leads qualifiés grâce au formulaire, puis présenter Audion à ceux qui arrivent sur la page.",
+    "en": "Generate qualified leads through the form, then introduce Audion to visitors who land on the page."
+  },
+  "audion.strategy2Title": {
+    "fr": "Version A : conversion d'abord",
+    "en": "Version A: conversion first"
+  },
+  "audion.strategy2Text": {
+    "fr": "Un hero centré sur le livre blanc et le formulaire, un aperçu du contenu, de la preuve sociale, puis une présentation d'Audion.",
+    "en": "A hero section focused on the white paper and form, followed by a content preview, social proof and an introduction to Audion."
+  },
+  "audion.strategy3Title": {
+    "fr": "Version B : marque et conversion",
+    "en": "Version B: brand and conversion"
+  },
+  "audion.strategy3Text": {
+    "fr": "Un hero qui mêle proposition de valeur et formulaire, puis « pourquoi l'audio ? » et une présentation plus poussée d'Audion.",
+    "en": "A hero section combining the value proposition and form, followed by an 'Why audio?' section and a more detailed introduction to Audion."
+  },
+  "audion.strategyConclusion": {
+    "fr": "La page finale reprend la structure de la version A, avec une section sur les atouts de l'audio issue de la B.",
+    "en": "The final page follows Version A's structure, with an additional section on the benefits of audio drawn from Version B."
+  },
+  "audion.decisionsTitle": {
+    "fr": "Décisions clés",
+    "en": "Key decisions"
+  },
+  "audion.decision1Title": {
+    "fr": "Un formulaire à 3 champs au lieu de 5",
+    "en": "A 3-field form instead of 5"
+  },
+  "audion.decision1Text": {
+    "fr": "Les sales voulaient 5 champs pour récolter un maximum de données. J'ai recommandé 2 à 3 champs maximum, car chaque champ en plus fait chuter le taux de complétion, surtout sur mobile. Le formulaire final compte 3 champs : nom, rôle (annonceur, agence ou adtech) et e-mail professionnel.",
+    "en": "The sales team wanted five fields to collect as much data as possible. I recommended limiting the form to two or three fields, as each additional field can reduce completion rates, especially on mobile. The final form has three fields: name, role (advertiser, agency or adtech) and work email."
+  },
+  "audion.decision2Title": {
+    "fr": "Un hero qui donne envie de télécharger",
+    "en": "A hero section built to drive downloads"
+  },
+  "audion.decision2Text": {
+    "fr": "Dès le premier écran : un titre centré sur le bénéfice, un visuel du rapport, la mention « 22 pages », des logos de marques pour rassurer et le formulaire.",
+    "en": "Above the fold: a benefit-led headline, a visual of the report, a '22 pages' label, brand logos to build trust and the form."
+  },
+  "audion.decision3Title": {
+    "fr": "Une page de remerciement qui prolonge la visite",
+    "en": "A thank-you page that extends the journey"
+  },
+  "audion.decision3Text": {
+    "fr": "Une confirmation du téléchargement, puis un appel à l'action vers Audion et trois cartes pour continuer à explorer.",
+    "en": "A download confirmation, followed by a call to action for Audion and three cards inviting visitors to explore further."
+  },
+  "audion.decision4Title": {
+    "fr": "Des itérations sans test utilisateur",
+    "en": "Iterations without user testing"
+  },
+  "audion.decision4Text": {
+    "fr": "Pas de test utilisateur sur ce projet : j'ai ajusté la page avec mon expérience des landing pages et les retours des sales et des CMOs. Les allers-retours ont porté sur le formulaire, les visuels, le titre et les textes, les icônes, les logos et les boutons.",
+    "en": "There was no user testing on this project. I refined the page using my landing page experience and feedback from the sales team and CMOs. Iterations focused on the form, visuals, headline and copy, icons, logos and buttons."
+  },
+  "audion.resultsTitle": {
+    "fr": "Résultats",
+    "en": "Results"
+  },
+  "audion.resultsText": {
+    "fr": "La landing est livrée en 6 semaines et en ligne : elle a servi de destination aux publicités LinkedIn. Elle arrive en bout de funnel et le trafic est resté limité, donc je n'ai pas de données de conversion fiables à partager.",
+    "en": "The landing page was delivered and launched within six weeks, serving as the destination for LinkedIn ads. It sat at the bottom of the funnel, and traffic remained limited, so I don't have reliable conversion data to share."
+  },
+  "audion.takeawaysTitle": {
+    "fr": "Ce que j'en retiens",
+    "en": "Key takeaways"
+  },
+  "audion.takeawaysText": {
+    "fr": "Proposer deux versions rend la discussion plus concrète. Et sur le formulaire, parler en leads et en taux de complétion m'a aidée à convaincre les sales : mon passé marketing a servi.",
+    "en": "Presenting two versions made the discussion more concrete. When discussing the form, framing the conversation around leads and completion rates helped me get buy-in from the sales team. My marketing background proved useful."
+  },
+  "audion.nextStepsTitle": {
+    "fr": "Ce que je ferais ensuite",
+    "en": "What I'd do next"
+  },
+  "audion.nextStepsText": {
+    "fr": "Tester deux titres et deux longueurs de formulaire, et analyser les sessions mobiles pour repérer où les utilisateurs abandonnent.",
+    "en": "Test two headlines and two form lengths, then analyse mobile sessions to identify where visitors drop off."
+  },
+  "audion.nextCaseStudy": {
+    "fr": "Lire le prochain case study",
+    "en": "Read the next case study"
+  },
+  "riseup.heroTitle": {
+    "fr": "Rise Up - Refonte du site web",
+    "en": "Rise Up - Website Redesign"
+  },
+  "riseup.heroSubtitle": {
+    "fr": "Refonte UX/UI du site de Rise Up, une plateforme B2B de gestion de la formation (LMS). J’ai mené la recherche UX et la refonte du site, des entretiens utilisateurs à la conception des interfaces et à l’intégration sur HubSpot.",
+    "en": "UX/UI redesign for Rise Up, a B2B Learning Management System (LMS). I led UX research and website redesign, from user interviews and interface design to HubSpot implementation."
+  },
+  "riseup.roleLabel": {
+    "fr": "Rôle",
+    "en": "Role"
+  },
+  "riseup.roleValue": {
+    "fr": "Audit UX/UI · Recherche utilisateur · Conception d’interfaces · Création d’assets visuels · Passage aux développeurs",
+    "en": "UX/UI audit · User research · Interface design · Visual asset creation · Development handoff"
+  },
+  "riseup.timeframeLabel": {
+    "fr": "Durée",
+    "en": "Timeframe"
+  },
+  "riseup.timeframeValue": {
+    "fr": "6 mois",
+    "en": "6 months"
+  },
+  "riseup.linkLabel": {
+    "fr": "Lien",
+    "en": "Link"
+  },
+  "riseup.viewWebsite": {
+    "fr": "Voir le site",
+    "en": "View website"
+  },
+  "riseup.toolsLabel": {
+    "fr": "Outils",
+    "en": "Tools"
+  },
+  "riseup.tocTitle": {
+    "fr": "Sommaire",
+    "en": "Table of contents"
+  },
+  "riseup.tocOverview": {
+    "fr": "Vue d’ensemble",
+    "en": "Overview"
+  },
+  "riseup.tocAudit": {
+    "fr": "Audit",
+    "en": "Audit"
+  },
+  "riseup.tocResearch": {
+    "fr": "Recherche",
+    "en": "Research"
+  },
+  "riseup.tocUX/UIDesign": {
+    "fr": "Conception UX/UI",
+    "en": "UX/UI Design"
+  },
+  "riseup.tocIntegration": {
+    "fr": "Intégration et mise en ligne",
+    "en": "Integration & Launch"
+  },
+  "riseup.tocOutcome": {
+    "fr": "Livrables",
+    "en": "Outcome"
+  },
+  "riseup.testimonial": {
+    "fr": "Camille est une excellente designer UX/UI, capable de rendre accessible le processus complexe de refonte d’un site web ou d’une application ! Nous avons collaboré à la refonte du site de Rise Up pour en faire à la fois une vitrine de marque pour un acteur innovant de la formation digitale et un puissant levier de génération de prospects. Elle s’est pleinement investie dans notre vision, en remettant constamment en question les idées établies et en proposant de nouvelles pistes pour que le site reste en phase avec les évolutions du secteur. Grâce à son expertise et à son engagement, nous avons livré le projet dans les délais et obtenu un résultat dont nous sommes fiers.",
+    "en": "Camille is an outstanding UX/UI designer who makes the complex process of a website or app redesign feel easy! We collaborated on the rebuild of the Rise Up website, transforming it into both a brand showcase for a learning tech innovator and a powerful demand-generation engine. She was deeply committed to realising our vision, constantly challenging assumptions, and introducing fresh ideas to keep the site aligned with evolving trends. Thanks to her expertise and drive, we delivered on time and with a result we’re proud of."
+  },
+  "riseup.recommenderTitle": {
+    "fr": "Directrice marketing chez Rise Up",
+    "en": "Head of Marketing at Rise Up"
+  },
+  "riseup.overviewTitle": {
+    "fr": "Vue d’ensemble",
+    "en": "Overview"
+  },
+  "riseup.overviewText": {
+    "fr": "Le projet comprenait l’audit du site existant, 14 entretiens avec des collaborateurs, des clients et des prospects, ainsi que la déclinaison de la nouvelle identité de marque de Rise Up sur le site. J’ai réalisé les wireframes, prototypes, maquettes UI et assets visuels dans Figma, puis accompagné le développeur jusqu’à l’intégration et à la mise en ligne.",
+    "en": "The project involved auditing the existing website, conducting 14 interviews with internal stakeholders, clients and prospects, and translating Rise Up’s new brand identity into a redesigned website. I created wireframes, prototypes, UI mockups and visual assets in Figma, then supported the developer through integration and launch."
+  },
+  "riseup.auditTitle": {
+    "fr": "Audit",
+    "en": "Audit"
+  },
+  "riseup.audit1Title": {
+    "fr": "Proposition de valeur peu claire",
+    "en": "Unclear value proposition"
+  },
+  "riseup.audit1Text": {
+    "fr": "L’offre de la plateforme et ses principaux différenciateurs devaient être plus faciles à comprendre.",
+    "en": "The platform’s offering and key differentiators needed to be easier to understand."
+  },
+  "riseup.audit2Title": {
+    "fr": "Navigation et structure des contenus",
+    "en": "Navigation & content structure"
+  },
+  "riseup.audit2Text": {
+    "fr": "La structure du site rendait certaines informations difficiles à trouver.",
+    "en": "The website structure made some information difficult to find."
+  },
+  "riseup.audit3Title": {
+    "fr": "Attentes des utilisateurs",
+    "en": "User expectations"
+  },
+  "riseup.audit3Text": {
+    "fr": "Les informations sur les tarifs et les fonctionnalités manquaient de clarté.",
+    "en": "Pricing and feature information lacked clarity."
+  },
+  "riseup.audit4Title": {
+    "fr": "Contraintes techniques",
+    "en": "Technical constraints"
+  },
+  "riseup.audit4Text": {
+    "fr": "Les maquettes devaient être conçues pour permettre leur intégration dans HubSpot.",
+    "en": "The designs had to be created for integration into HubSpot."
+  },
+  "riseup.audit5Title": {
+    "fr": "Cohérence visuelle",
+    "en": "Visual consistency"
+  },
+  "riseup.audit5Text": {
+    "fr": "La refonte devait traduire la nouvelle identité de marque de Rise Up dans une expérience digitale cohérente.",
+    "en": "The redesign needed to translate Rise Up’s new brand identity into a cohesive digital experience."
+  },
+  "riseup.researchTitle": {
+    "fr": "Recherche utilisateur",
+    "en": "Research"
+  },
+  "riseup.research1Title": {
+    "fr": "Entretiens utilisateurs",
+    "en": "User Interviews"
+  },
+  "riseup.research1Text": {
+    "fr": "J’ai mené 9 entretiens avec des clients, des prospects et des professionnels des ressources humaines et de la formation. L’objectif était de comprendre leurs besoins, leurs attentes et les informations qu’ils recherchent lorsqu’ils évaluent une plateforme de formation.",
+    "en": "I conducted 9 interviews with clients, prospects, and professionals in HR and learning. The goal was to understand their needs, expectations, and the information they look for when evaluating a learning platform."
+  },
+  "riseup.research2Title": {
+    "fr": "Entretiens internes",
+    "en": "Stakeholder Interviews"
+  },
+  "riseup.research2Text": {
+    "fr": "J’ai mené 5 entretiens avec des membres de l’équipe Rise Up, dont des représentants de la direction, des équipes Learning et Sales, afin de comprendre les objectifs de l’entreprise et de recueillir leurs points de vue sur le site existant.",
+    "en": "I conducted 5 internal interviews with Rise Up team members, including leadership and representatives from Learning and Sales, to understand business objectives and gather perspectives on the existing website."
+  },
+  "riseup.research3Title": {
+    "fr": "Analyse concurrentielle",
+    "en": "Competitive Evaluation"
+  },
+  "riseup.research3Text": {
+    "fr": "Analyse UX/UI des principaux sites concurrents afin d’étudier les pratiques du secteur et d’identifier des pistes de différenciation pour Rise Up.",
+    "en": "UX/UI analysis of key competitor websites to review industry practices and identify opportunities for Rise Up to stand out."
+  },
+  "riseup.solutionsTitle": {
+    "fr": "Conception UX/UI",
+    "en": "UX/UI Design"
+  },
+  "riseup.solution1Title": {
+    "fr": "Architecture de l’information",
+    "en": "Information architecture"
+  },
+  "riseup.solution1Text": {
+    "fr": "Réorganisation de la structure des pages et de la hiérarchie des contenus pour faciliter la navigation dans l’offre.",
+    "en": "Reworked page structure and content hierarchy to make the offering easier to navigate."
+  },
+  "riseup.solution2Title": {
+    "fr": "Conception des interfaces",
+    "en": "Interface design"
+  },
+  "riseup.solution2Text": {
+    "fr": "Réalisation des wireframes, prototypes et maquettes haute fidélité dans Figma.",
+    "en": "Created wireframes, prototypes, and high-fidelity mockups in Figma."
+  },
+  "riseup.solution3Title": {
+    "fr": "Déclinaison de l’identité de marque",
+    "en": "Brand integration"
+  },
+  "riseup.solution3Text": {
+    "fr": "Application de la nouvelle identité visuelle aux interfaces du site.",
+    "en": "Applied the new visual identity across the website interfaces."
+  },
+  "riseup.solution4Title": {
+    "fr": "Assets visuels",
+    "en": "Visual assets"
+  },
+  "riseup.solution4Text": {
+    "fr": "Création de visuels statiques et de vidéos animées en 2D pour présenter la plateforme et ses fonctionnalités.",
+    "en": "Created static graphics and 2D animated videos to illustrate the platform and its features."
+  },
+  "riseup.solution5Title": {
+    "fr": "Pages clés",
+    "en": "Key pages"
+  },
+  "riseup.solution5Text": {
+    "fr": "Conception des pages et de la mise en page des contenus pour présenter le produit et guider les visiteurs dans la découverte de l’offre.",
+    "en": "Designed website pages and content layouts to present the product and guide visitors through the offering."
+  },
+  "riseup.integrationTitle": {
+    "fr": "Intégration et mise en ligne",
+    "en": "Integration & Launch"
+  },
+  "riseup.integrationText": {
+    "fr": "J’ai transmis les maquettes au développeur et accompagné leur intégration dans HubSpot jusqu’à la mise en ligne. J’ai également assuré le suivi du projet, notamment la gestion des échéances, les échanges avec le client et le suivi quotidien.\n\nLe site refondu a été livré, intégré et publié.",
+    "en": "I handed off the designs to the developer and supported their implementation in HubSpot through to launch. I also handled project follow-up, including deadline tracking, client communication, and day-to-day coordination.\n\nThe redesigned website was delivered, integrated, and published."
+  },
+  "riseup.outcomeTitle": {
+    "fr": "Livrables",
+    "en": "Outcome"
+  },
+  "riseup.outcomeIntro": {
+    "fr": "Le nouveau site a été mis en ligne sur HubSpot en cohérence avec la nouvelle identité de marque de Rise Up. J’ai également créé un guide pratique pour modifier les fichiers Figma et un guide de style afin d’aider l’équipe à mettre à jour les éléments du site et à maintenir la cohérence de la marque dans le temps.\n\nLa majorité des assets visuels que j’ai créés est toujours utilisée sur le site actuel.",
+    "en": "The redesigned website was launched on HubSpot, aligned with Rise Up’s new brand identity. I also created a Figma how-to guide and a design style guide to help the team update website assets and maintain brand consistency over time.\n\nMost of the visual assets I created remain in use on the current website."
+  },
+  "riseup.nextCaseStudy": {
+    "fr": "Découvrir l’étude de cas suivante",
+    "en": "Read the next case study"
+  }
+}
