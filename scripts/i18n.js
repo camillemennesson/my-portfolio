@@ -260,5 +260,10 @@
   } else {
     setLanguage(detect());
   }
+  document.addEventListener("click", function (e) {
+    console.log("Clicked:", e.target);
+    console.log("Toggle:", e.target.closest(".language-dropdown__toggle"));
+    console.log("Dropdown:", e.target.closest(".language-dropdown"));
+});
 
 })();
