@@ -40,7 +40,7 @@
     <div class="intro-container">
         <section class="intro">
             <h1 data-i18n="intro.title">UX/UI designer pour produits web et mobile.</h1>
-            <p data-i18n="intro.text">De la recherche utilisateur à l'intégration, je conçois avec les objectifs business en tête. Ex-marketing chez Gameloft et Google.</p>
+            <p data-i18n="intro.text">5 ans en design UX/UI, après du marketing chez Gameloft et Google. Je couvre tout le processus, de la recherche utilisateur à l'intégration.</p>
 
             <div class="ticks-line">
                 <span class="tick-item" data-i18n="intro.tick1">Dashboards SaaS</span>
