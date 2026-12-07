@@ -152,22 +152,24 @@ html.is-language-fading {
 }
 
 /* Navbar default state */
-.navbar-white{
-
+.navbar-white {
+    position: relative;
+    z-index: 1000;
+    isolation: auto;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 1.25rem;
-    transition: background-color 0.2s ease;
-    background: transparent;
+    padding: 2rem;
     color: #222;
+    background: transparent;
+    transition: background-color 0.2s ease;
 }
 
 .navbar-white.is-scrolled {
-    background-color: rgba(255, 255, 255, 0.82);
-    backdrop-filter: blur(16px);
+    background-color: rgba(255, 255, 255, 0.75);
     -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
 }
 
 /* NAVIGATION LINKS */
