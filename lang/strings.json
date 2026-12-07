@@ -20,12 +20,20 @@
     "en": "From user research to implementation, I design with business goals in mind. Formerly in marketing at Gameloft and Google."
   },
   "intro.tick1": {
-    "fr": "Recherche utilisateur",
-    "en": "User research"
+    "fr": "Dashboards SaaS",
+    "en": "Dashboards SaaS"
   },
   "intro.tick2": {
-    "fr": "Prototypage",
-    "en": "Prototyping"
+    "fr": "Apps mobiles",
+    "en": "Mobile apps"
+  },
+  "intro.tick3": {
+    "fr": "Landing pages",
+    "en": "Landing pages"
+  },
+  "intro.tick4": {
+    "fr": "Design system",
+    "en": "Design system"
   },
   "intro.stamp": {
     "fr": "Vibe-coded from scratch",

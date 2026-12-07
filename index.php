@@ -39,10 +39,10 @@
             <p data-i18n="intro.text">De la recherche utilisateur à l'intégration, je conçois avec les objectifs business en tête. Ex-marketing chez Gameloft et Google.</p>
 
             <div class="ticks-line">
-                <span class="tick-item" data-i18n="intro.tick1">Recherche utilisateur</span>
-                <span class="tick-item" data-i18n="intro.tick2">Prototypage</span>
-                <span class="tick-item">Design System</span>
-                <span class="tick-item">Intégration</span>
+                <span class="tick-item" data-i18n="intro.tick1">Dashboards SaaS</span>
+                <span class="tick-item" data-i18n="intro.tick2">Apps mobiles</span>
+                <span class="tick-item" data-i18n="intro.tick3">Landing pages</span>
+                <span class="tick-item" data-i18n="intro.tick4">Design system</span>
             </div>
         </section>
 
