@@ -4,15 +4,16 @@
 
 <head>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQSFXRTNCS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VQSFXRTNCS">
+    </script>
 
-  gtag('config', 'G-VQSFXRTNCS');
-</script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-VQSFXRTNCS');
+    </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-i18n="about.metaTitle">About</title>
@@ -22,7 +23,7 @@
     <link rel="stylesheet" href="<?= asset('styles/style.css') ?>">
     <script src="<?= asset('components/components.js') ?>"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
-    <div id="navbar-placeholder" data-navbar-type="white"></div>
+
 </head>
     
 <body id="home">
