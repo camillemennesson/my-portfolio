@@ -39,7 +39,7 @@
 
 .language-dropdown__menu {
     position: absolute;
-    top: calc(100% + 10px);
+    top: calc(100% + 2px);
     right: 0;
     z-index: 1000;
     min-width: 125px;
