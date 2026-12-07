@@ -1,3 +1,4 @@
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/asset.php'; ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,18 +11,16 @@
 
   gtag('config', 'G-VQSFXRTNCS');
 </script>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="audion.metaTitle">Camille Mennesson Portfolio - Audion</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <title data-i18n="about.metaTitle">About</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="<?php echo 'styles/styleguide.css?='.time(); ?>">
-    <link rel="stylesheet" type="text/css" href="<?php echo 'styles/components.css?='.time(); ?>">
-    <link rel="stylesheet" type="text/css" media="all" href="<?php echo 'styles/style.css?='.time(); ?>"/>
+    <link rel="stylesheet" href="<?= asset('styles/styleguide.css') ?>">
+    <link rel="stylesheet" href="<?= asset('styles/components.css') ?>">
+    <link rel="stylesheet" href="<?= asset('styles/style.css') ?>">
+    <script src="<?= asset('components/components.js') ?>"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
-    <script src="components/components.js"></script>
-
+    <div id="navbar-placeholder" data-navbar-type="white"></div>
 </head>
 
 <div id="floating-nav-placeholder"></div>

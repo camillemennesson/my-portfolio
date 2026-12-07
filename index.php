@@ -1,4 +1,4 @@
-
+<?php require_once $_SERVER['DOCUMENT_ROOT'] . '/includes/asset.php'; ?>
 <!DOCTYPE html>
 <html lang="fr">
 
@@ -15,23 +15,14 @@
 </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Camille Mennesson UX-UI Designer</title>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-     <!-- Inter Sans serif -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" 
-    rel="stylesheet">
-     <!-- Styleguide CSS -->
-    <link rel="stylesheet" type="text/css" href="<?php echo 'styles/styleguide.css?='.time(); ?>">
-     <!-- Components CSS -->
-    <link rel="stylesheet" type="text/css" href="<?php echo 'styles/components.css?v=7'.time(); ?>">
-    <!-- Main CSS -->
-    <link rel="stylesheet" type="text/css" media="all" href="<?php echo 'styles/style.css?='.time(); ?>"/>
-    <!-- Bootstrap Icons -->
+    <title data-i18n="about.metaTitle">About</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="<?= asset('styles/styleguide.css') ?>">
+    <link rel="stylesheet" href="<?= asset('styles/components.css') ?>">
+    <link rel="stylesheet" href="<?= asset('styles/style.css') ?>">
+    <script src="<?= asset('components/components.js') ?>"></script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
-    
+    <div id="navbar-placeholder" data-navbar-type="white"></div>
 </head>
     
 <body id="home">
