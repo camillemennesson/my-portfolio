@@ -39,7 +39,7 @@ const navbarPlaceholder = document.getElementById("navbar-placeholder");
 if (navbarPlaceholder) {
     const navbarType = navbarPlaceholder.dataset.navbarType || "white";
 
-    fetch("/components/navbar.html?v=" + Date.now())
+        fetch("/components/navbar.html", { cache: "no-cache" })
         .then(response => {
             if (!response.ok) {
                 throw new Error("Navbar not found: " + response.status);
@@ -93,7 +93,7 @@ if (navbarPlaceholder) {
     if (footerPlaceholder) {
         const footerType = footerPlaceholder.dataset.footerType || "white";
 
-        fetch("/components/footer.html")
+            fetch("/components/footer.html", { cache: "no-cache" })
             .then(response => {
                 if (!response.ok) {
                     throw new Error("Footer not found: " + response.status);
@@ -174,8 +174,7 @@ if (navbarPlaceholder) {
     );
 
     if (floatingNavPlaceholder) {
-        fetch("/components/floating-nav.html")
-            .then(response => {
+            fetch("/components/floating-nav.html", { cache: "no-cache" })            .then(response => {
                 if (!response.ok) {
                     throw new Error("Floating nav not found: " + response.status);
                 }

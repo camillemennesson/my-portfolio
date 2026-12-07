@@ -30,8 +30,7 @@
 
   async function load(lang) {
     if (!cache[lang]) {
-      const res = await fetch("lang/" + lang + ".json");
-
+      const res = await fetch("/lang/" + lang + ".json", { cache: "no-cache" });
       if (!res.ok) {
         throw new Error("Cannot load lang/" + lang + ".json");
       }
