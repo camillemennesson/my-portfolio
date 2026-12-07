@@ -1,13 +1,6 @@
-@font-face {
-  font-family: "Google Sans";
-  src: url("/fonts/google-sans/google-sans-variable.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-}
 
 :root {
-  --font-main: "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-main: "Google Sans", Arial, sans-serif;
 }
 
 body {
@@ -18,6 +11,10 @@ button, input, select, textarea {
   font: inherit;
 }
 
+.nav_link,
+.nav_data {
+  font-size: 0.875rem; /* 14px */
+}
 
 /* Reset some default styles */
 * {
