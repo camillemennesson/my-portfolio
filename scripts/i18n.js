@@ -28,18 +28,30 @@
   // LOAD TRANSLATIONS
   // -------------------------------
 
-  async function load(lang) {
-    if (!cache[lang]) {
-      const res = await fetch("/lang/" + lang + ".json", { cache: "no-cache" });
-      if (!res.ok) {
-        throw new Error("Cannot load lang/" + lang + ".json");
-      }
+let all = null;
 
-      cache[lang] = await res.json();
+async function load(lang) {
+  if (cache[lang]) return cache[lang];
+
+  try {
+    if (!all) {
+      const res = await fetch("/lang/strings.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("strings.json: " + res.status);
+      all = await res.json();
     }
-
-    return cache[lang];
+    cache[lang] = {};
+    for (const key in all) {
+      cache[lang][key] = (all[key] && all[key][lang]) || (all[key] && all[key].fr) || key;
+    }
+  } catch (err) {
+    console.error("strings.json KO, repli sur " + lang + ".json", err);
+    const res = await fetch("/lang/" + lang + ".json", { cache: "no-cache" });
+    if (!res.ok) throw new Error("Cannot load /lang/" + lang + ".json");
+    cache[lang] = await res.json();
   }
+
+  return cache[lang];
+}
 
   // -------------------------------
   // APPLY TRANSLATIONS
