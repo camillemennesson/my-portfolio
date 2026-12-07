@@ -1,47 +1,21 @@
-/* EUCLID CIRCULAR A - USED WEIGHTS ONLY */
 @font-face {
-    font-family: 'Euclid Circular A';
-    src: url('../fonts/euclid-circular-a/EuclidCircularA-Light.woff2') format('woff2'),
-         url('../fonts/euclid-circular-a/EuclidCircularA-Light.woff') format('woff');
-    font-weight: 300;
-    font-style: normal;
-    font-display: swap;
+  font-family: "Google Sans";
+  src: url("../fonts/google-sans/google-sans-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
 }
 
-@font-face {
-    font-family: 'Euclid Circular A';
-    src: url('../fonts/euclid-circular-a/EuclidCircularA-Regular.woff2') format('woff2'),
-         url('../fonts/euclid-circular-a/EuclidCircularA-Regular.woff') format('woff');
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
+:root {
+  --font-main: "Google Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
 }
 
-@font-face {
-    font-family: 'Euclid Circular A';
-    src: url('../fonts/euclid-circular-a/EuclidCircularA-Medium.woff2') format('woff2'),
-         url('../fonts/euclid-circular-a/EuclidCircularA-Medium.woff') format('woff');
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
+body {
+  font-family: var(--font-main);
 }
 
-@font-face {
-    font-family: 'Euclid Circular A';
-    src: url('../fonts/euclid-circular-a/EuclidCircularA-SemiBold.woff2') format('woff2'),
-         url('../fonts/euclid-circular-a/EuclidCircularA-SemiBold.woff') format('woff');
-    font-weight: 600;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Euclid Circular A';
-    src: url('../fonts/euclid-circular-a/EuclidCircularA-Bold.woff2') format('woff2'),
-         url('../fonts/euclid-circular-a/EuclidCircularA-Bold.woff') format('woff');
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
+button, input, select, textarea {
+  font: inherit;
 }
 
 
@@ -66,7 +40,6 @@ html {
 }
 
 body {
-    font-family: 'Open Sans', sans-serif;
     line-height: 1.7rem;
     min-height: 100vh;
     margin: 0;
@@ -698,7 +671,6 @@ body .footer-white {
 
 .intro i {
     text-decoration: none;
-    font-family: 'Euclid Circular A', sans-serif;
     }
 
 
@@ -862,7 +834,6 @@ a {
     position: sticky;
     top: 80px;
     max-width: 400px;
-    font-family: 'Euclid Circular A', sans-serif;
     font-weight: 400;
     font-size: 1rem;
     margin-top: 4rem;
@@ -1548,7 +1519,6 @@ case-study h2 {
   background-color: #222222;
   color: #F7F6EB;
 
-  font-family: inherit;
   font-size: 0.875rem;
   text-decoration: none;
   cursor: pointer;
@@ -1860,7 +1830,6 @@ flex:2;
   flex-shrink: 0;
   padding: 0.3rem 0.8rem ;
   border-radius: 40px;
-  font-family: "Bricolage Grotesque", Helvetica, sans-serif;
   font-weight: 500;
   font-size: 0.9rem;
   line-height: 1.2;
@@ -1893,7 +1862,6 @@ flex:2;
   margin: 0;
   font-size: 1rem;
   line-height: 1.6;
-  font-family: "Euclid Circular A", Helvetica, sans-serif;
   color: #111;
 }
 

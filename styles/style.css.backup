@@ -7,7 +7,6 @@
 
   
 body {
-    font-family: 'Inter', sans-serif;
     line-height: 1.7rem;
     min-height: 100vh;
     margin: 0;
@@ -192,12 +191,10 @@ section {
 .button a {
     color:#000;
     text-decoration: none;
-    font-family: 'Inter', sans-serif;
     }
 
 .intro i {
     text-decoration: none;
-    font-family: 'Inter', sans-serif;
     }
 
 
@@ -823,7 +820,6 @@ a {
     text-align: center; /* Center the button horizontally */
     margin-top: 8rem; /* Space above the button */
     margin-bottom: 8rem;
-    font-family: 'Inter', sans-serif;
 }
 
 
