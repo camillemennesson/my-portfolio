@@ -149,13 +149,13 @@ html.is-language-fading {
     position: sticky;
     top: 0;
     z-index: 1000;
+    width: 100%;
+    transition: background-color 0.2s ease;
 }
 
 /* Navbar default state */
 .navbar-white {
     position: relative;
-    z-index: 1000;
-    isolation: auto;
     width: 100%;
     display: flex;
     align-items: center;
@@ -163,11 +163,10 @@ html.is-language-fading {
     padding: 2rem;
     color: #222;
     background: transparent;
-    transition: background-color 0.2s ease;
-}
+  }
 
 .navbar-white.is-scrolled {
-    background-color: rgba(255, 255, 255, 0.75);
+    background: rgba(255, 255, 255, 0.75);
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
 }

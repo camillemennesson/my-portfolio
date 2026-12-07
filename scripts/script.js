@@ -62,7 +62,9 @@ if (navbarPlaceholder) {
             navbarPlaceholder.replaceChildren(chosen);
 
             const updateNavbar = () => {
-                chosen.classList.toggle("is-scrolled", window.scrollY > 20);
+                const isScrolled = window.scrollY > 20;
+                chosen.classList.toggle("is-scrolled", isScrolled);
+                navbarPlaceholder.classList.toggle("is-scrolled", isScrolled);
             };
 
             // Initialisation immédiate
