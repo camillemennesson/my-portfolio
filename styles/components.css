@@ -150,7 +150,6 @@ html.is-language-fading {
     top: 0;
     z-index: 1000;
     width: 100%;
-    transition: background-color 0.2s ease;
 }
 
 /* Navbar default state */
@@ -163,17 +162,13 @@ html.is-language-fading {
     padding: 2rem;
     color: #222;
     background: transparent;
-  }
-
-#navbar-placeholder.is-scrolled {
-    background: rgba(255, 255, 255, 0.4);
-    -webkit-backdrop-filter: blur(16px);
-    backdrop-filter: blur(16px);
+    transition: background-color 0.2s ease;
 }
 
 .navbar-white.is-scrolled {
-    background: transparent;
-    backdrop-filter: none;
+    background-color: rgba(255, 255, 255, 0.7);
+    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(16px);
 }
 
 /* NAVIGATION LINKS */
