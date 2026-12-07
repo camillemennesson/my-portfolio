@@ -35,14 +35,14 @@
 
     <div class="intro-container">
         <section class="intro">
-            <h1 data-i18n="intro.title">Ex-marketing chez Gameloft & Google, aujourd'hui UX/UI designer freelance.</h1>
-            <p data-i18n="intro.text">Je rejoins des équipes en France et à l'international pour concevoir des produits web et mobile.</p>
+            <h1 data-i18n="intro.title">UX/UI designer pour produits web et mobile.</h1>
+            <p data-i18n="intro.text">De la recherche utilisateur à l'intégration, je conçois avec les objectifs business en tête. Ex-marketing chez Gameloft et Google.</p>
 
             <div class="ticks-line">
                 <span class="tick-item" data-i18n="intro.tick1">Recherche utilisateur</span>
                 <span class="tick-item" data-i18n="intro.tick2">Prototypage</span>
-                <span class="tick-item">UI Kit</span>
-                <span class="tick-item">Vibe-coding</span>
+                <span class="tick-item">Design System</span>
+                <span class="tick-item">Intégration</span>
             </div>
         </section>
 
